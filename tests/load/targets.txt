@@ -1,0 +1,9 @@
+GET http://127.0.0.1:8080/_info
+
+GET http://127.0.0.1:8080/departments/1?depth=2
+
+GET http://127.0.0.1:8080/departments/2?depth=1
+
+POST http://127.0.0.1:8080/departments/
+Content-Type: application/json
+@tests/load/body_create_dept_root.json
